@@ -1,0 +1,21 @@
+{
+  "name": "timetable-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for timetable management system",
+  "private": true,
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "keywords": [
+    "timetable",
+    "education",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "firebase": "^12.3.0"
+  }
+}

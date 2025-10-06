@@ -1,0 +1,231 @@
+Table,Section,Class Teacher,Class Room,Day,8:30 to 9:30,9:30 to 10:30,10:45 to 11:45,11:45 to 12:45,1:30 to 2:30,2:30 to 3:30,3:30 to 4:30
+Timetable,A,Shubha T V,207,MON,HRD,HRD,CN,SE&PM,SE&PM Lab (A1), DBMS Lab (A2), CN Lab (A3),DVT/React
+Timetable,A,Shubha T V,207,TUE,DBMS,A.JAVA,DBMS Lab (A1), CN Lab (A2), CC Lab (A3),CN,SE&PM,Library
+Timetable,A,Shubha T V,207,WED,A.JAVA,DBMS,Bioscience,DVT/React,Sports/Cultural/Technical Activities,,
+Timetable,A,Shubha T V,207,THU,CN Lab (A1), CC Lab (A2), SE&PM Lab (A3),SE&PM,DVT/React,CN,A.JAVA,Library
+Timetable,A,Shubha T V,207,FRI,Bioscience,DBMS,CC Lab (A1), SE&PM Lab (A2), DBMS Lab (A3),PBL/ABL,PBL/ABL,
+Timetable,A,Shubha T V,207,SAT,PBL/ABL,PBL/ABL,PBL/ABL,PBL/ABL,,
+Timetable,B,Vinutha K,301,MON,"SE&PM Lab (B1), DBMS Lab (B2), CN Lab (B3)","SE&PM Lab (B1), DBMS Lab (B2), CN Lab (B3)",HRD,HRD,CN,DVT/React,DVT/React
+Timetable,B,Vinutha K,301,TUE,Bioscience,A.JAVA,"DBMS Lab (B1), CN Lab (B2), CC Lab (B3)","DBMS Lab (B1), CN Lab (B2), CC Lab (B3)",CN,SE&PM,Library
+Timetable,B,Vinutha K,301,WED,CN,A.JAVA,DBMS,DVT/React,Sports/Cultural/Technical Activities,,
+Timetable,B,Vinutha K,301,THU,DBMS,SE&PM,A.JAVA,DVT/React,PBL/ABL,PBL/ABL,
+Timetable,B,Vinutha K,301,FRI,Bioscience,SE&PM,"CC Lab (B1), SE&PM Lab (B2), DBMS Lab (B3)","CC Lab (B1), SE&PM Lab (B2), DBMS Lab (B3)","CN Lab (B1), CC Lab (B2), SE&PM Lab (B3)","CN Lab (B1), CC Lab (B2), SE&PM Lab (B3)",Library
+Timetable,B,Vinutha K,301,SAT,PBL/ABL,PBL/ABL,PBL/ABL,PBL/ABL,,
+Timetable,C,Jyothi P K,302,MON,DBMS,SE&PM,"SE&PM Lab (C1), DBMS Lab (C2), CN Lab (C3)","SE&PM Lab (C1), DBMS Lab (C2), CN Lab (C3)",A.JAVA,SE&PM,DVT/React
+Timetable,C,Jyothi P K,302,TUE,"DBMS Lab (C1), CN Lab (C2), CC Lab (C3)","DBMS Lab (C1), CN Lab (C2), CC Lab (C3)",Bioscience,CN,HRD,HRD,Library
+Timetable,C,Jyothi P K,302,WED,"CN Lab (C1), CC Lab (C2), SE&PM Lab (C3)","CN Lab (C1), CC Lab (C2), SE&PM Lab (C3)",CN,DVT/React,Sports/Cultural/Technical Activities,,
+Timetable,C,Jyothi P K,302,THU,A.JAVA,CN,DBMS,DVT/React,"CC Lab (C1), SE&PM Lab (C2), DBMS Lab (C3)","CC Lab (C1), SE&PM Lab (C2), DBMS Lab (C3)",Library
+Timetable,C,Jyothi P K,302,FRI,Bioscience,A.JAVA,SE&PM,DBVS,PBL/ABL,PBL/ABL,
+Timetable,C,Jyothi P K,302,SAT,PBL/ABL,PBL/ABL,PBL/ABL,PBL/ABL,,
+
+
+
+,,,,,,,,,,,
+Table,Section,Course Code,Course Name,Faculty Name,,,,,,,
+Course Details,A,23CST501,CN,Dr. Prasad A Y,,,,,,,
+Course Details,A,23CSI502,SE&PM,Shubha T V,,,,,,,
+Course Details,A,23CSI503,DBMS,Dr. Bindiya M K,,,,,,,
+Course Details,A,23CSP512,A. JAVA (PE),Rajani,,,,,,,
+Course Details,A,23CSE532,DVT (ETC),Vinutha K (LH-207),,,,,,,
+Course Details,A,23CSE534,React JS(ETC),Kavya G (LH-302),,,,,,,
+Course Details,A,23SFHH06,Bioscience,Paramesh,,,,,,,
+Course Details,A,23PASN01,PE,New Faculty,,,,,,,
+Course Details,A,23YOGN02,YOGA,Chetana K N,,,,,,,
+Course Details,A,23NSSN03,NSS,Dr. Arun Kumar D R,,,,,,,
+Course Details,A,23IKSN05,IKS,Dr. Prakruthi M K,,,,,,,
+Course Details,B,23CST501,CN,Vinutha K,,,,,,,
+Course Details,B,23CSI502,SE&PM,Dr. Shantha Kumar H C,,,,,,,
+Course Details,B,23CSI503,DBMS,Dr. Ajay B N,,,,,,,
+Course Details,B,23CSP512,A. JAVA (PE),Dhananjaya M,,,,,,,
+Course Details,B,23CSE532,DVT (ETC),Dr. Prakruthi M K (LH-301),,,,,,,
+Course Details,B,23CSE534,React JS(ETC),Kavya G (LH-302),,,,,,,
+Course Details,B,23SFHH06,Bioscience,Dr. Banu Prakash,,,,,,,
+Course Details,B,23PASN01,PE,Lochan Gowda M,,,,,,,
+Course Details,B,23YOGN02,YOGA,Chetana K N,,,,,,,
+Course Details,B,23NSSN03,NSS,Dr. Arun Kumar D R,,,,,,,
+Course Details,B,23IKSN05,IKS,Dr. Prakruthi M K,,,,,,,
+Course Details,C,23CST501,CN,Lochan Gowda M,,,,,,,
+Course Details,C,23CSI502,SE&PM,Dr. Shantha Kumar H C,,,,,,,
+Course Details,C,23CSI503,DBMS,Jyothi P.K,,,,,,,
+Course Details,C,23CSP512,A. JAVA (PE),Dr. Arun kumar D R,,,,,,,
+Course Details,C,23CSE532,DVT (ETC),Dr. Prakruthi M K (LH-301),,,,,,,
+Course Details,C,23CSE534,"React JS(ETC)","Vinutha K (LH-207), Kavya G (LH-302)",,,,,,,
+Course Details,C,23SFHH06,Bioscience,Dr. Savitha,,,,,,,
+Course Details,C,23PASN01,PE,Santhosh K,,,,,,,
+Course Details,C,23YOGN02,YOGA,Chetana K N,,,,,,,
+Course Details,C,23NSSN03,NSS,Dr. Arun Kumar D R,,,,,,,
+Course Details,C,23IKSN05,IKS,Dr. Prakruthi M K,,,,,,,
+
+
+
+,,,,,,,,,,,
+Table,Section,Course Code,Course Name,Faculty Name,Lab Allotted Name,,,,,,
+Laboratory Details,A,23CSI502,SE&PM,Jyothi P.K,"Sutherland and Lee Lab - 01 (A1&A3), Alan Turing Lab - 3 (A2)",,,,,,,
+Laboratory Details,A,23CSI503,DBMS,Dr. Bindiya M K,Bellmen ford Lab - 01,,,,,,,
+Laboratory Details,A,23CSL504,CN Lab,Dr. Prasad A Y,Bellmen Ford Lab - 3,,,,,,,
+Laboratory Details,A,23CSAE52,CC,Vijayalaxmi Joshi,"Charles Babbage Lab - 01 (A1), Alan Turing Lab - 1 & 3 (A2&A3)",,,,,,,
+Laboratory Details,B,23CSI502,SE&PM,Lochan Gowda M,Sutherland and Lee Lab - 2,,,,,,,
+Laboratory Details,B,23CSI503,DBMS,Dr. Ajay B N,Bellmen ford Lab - 02,,,,,,,
+Laboratory Details,B,23CSL504,CN Lab,Vinutha K,Alan Turing Lab - 03,,,,,,,
+Laboratory Details,B,23CSAE52,CC,Srinidhi K S,"Charles Babbage Lab - 02 (B1&B2), Alan Turing Lab - 2 (B3)",,,,,,,
+Laboratory Details,C,23CSI502,SE&PM,Dr. Shaethakumar H C,"Sutherland and Lee Lab - 01 (C1&C2), Sutherland and Lee Lab - 02 (C3)",,,,,,,
+Laboratory Details,C,23CSI503,DBMS,Jyothi P.K,"Bellmen ford Lab - 01 (C1&C2), Bellmen ford Lab - 02 (C3)",,,,,,,
+Laboratory Details,C,23CSL504,CN Lab,Lochan Gowda M,"Bellmen Ford Lab - 3(C1&C2), Alan Turing Lab - 03 (C3)",,,,,,,
+Laboratory Details,C,23CSAE52,CC,Dr. Ajay B N,"Charles Babbage Lab - 01 (C1&C2), Charles Babbage Lab - 02 (C3)",,,,,,,
+
+Semester,Section,Day,StartTime,EndTime,CourseCode,CourseName,FacultyName,ClassType,Batch,Location
+5,A,Monday,08:30,09:30,NA,HRD,NA,Activity,All,Classroom 207
+5,A,Monday,09:30,10:30,23CST501,CN,Dr. Prasad A Y,Theory,All,Classroom 207
+5,A,Monday,10:45,11:45,23CST501,CN,Dr. Prasad A Y,Theory,All,Classroom 207
+5,A,Monday,11:45,12:45,23CSI502,SE&PM,Shubha T V,Theory,All,Classroom 207
+5,A,Monday,13:30,14:30,23CSI502,SE&PM Lab,Jyothi P.K,Lab,A1,"Sutherland and Lee Lab - 01"
+5,A,Monday,13:30,14:30,23CSI503,DBMS Lab,Dr. Bindiya M K,Lab,A2,"Bellmen ford Lab - 01"
+5,A,Monday,13:30,14:30,23CSL504,CN Lab,Dr. Prasad A Y,Lab,A3,"Bellmen Ford Lab - 3"
+5,A,Monday,14:30,15:30,23CSI502,SE&PM Lab,Jyothi P.K,Lab,A1,"Sutherland and Lee Lab - 01"
+5,A,Monday,14:30,15:30,23CSI503,DBMS Lab,Dr. Bindiya M K,Lab,A2,"Bellmen ford Lab - 01"
+5,A,Monday,14:30,15:30,23CSL504,CN Lab,Dr. Prasad A Y,Lab,A3,"Bellmen Ford Lab - 3"
+5,A,Monday,15:30,16:30,23CSE532,DVT,Vinutha K,Theory,All,Classroom 207
+5,A,Tuesday,08:30,09:30,23CSE532,DVT,Vinutha K,Theory,All,Classroom 207
+5,A,Tuesday,09:30,10:30,23CSP512,A. JAVA,Rajani,Theory,All,Classroom 207
+5,A,Tuesday,10:45,11:45,23CSI503,DBMS Lab,Dr. Bindiya M K,Lab,A1,"Bellmen ford Lab - 01"
+5,A,Tuesday,10:45,11:45,23CSL504,CN Lab,Dr. Prasad A Y,Lab,A2,"Bellmen Ford Lab - 3"
+5,A,Tuesday,10:45,11:45,23CSAE52,CC Lab,Vijayalaxmi Joshi,Lab,A3,"Alan Turing Lab - 1 & 3"
+5,A,Tuesday,11:45,12:45,23CSI503,DBMS Lab,Dr. Bindiya M K,Lab,A1,"Bellmen ford Lab - 01"
+5,A,Tuesday,11:45,12:45,23CSL504,CN Lab,Dr. Prasad A Y,Lab,A2,"Bellmen Ford Lab - 3"
+5,A,Tuesday,11:45,12:45,23CSAE52,CC Lab,Vijayalaxmi Joshi,Lab,A3,"Alan Turing Lab - 1 & 3"
+5,A,Tuesday,13:30,14:30,23CST501,CN,Dr. Prasad A Y,Theory,All,Classroom 207
+5,A,Tuesday,14:30,15:30,23CSI502,SE&PM,Shubha T V,Theory,All,Classroom 207
+5,A,Tuesday,15:30,16:30,NA,Library,NA,Activity,All,NA
+5,A,Wednesday,08:30,09:30,23CSP512,A. JAVA,Rajani,Theory,All,Classroom 207
+5,A,Wednesday,09:30,10:30,23CSI503,DBMS,Dr. Bindiya M K,Theory,All,Classroom 207
+5,A,Wednesday,10:45,11:45,23SFHH06,Bioscience,Paramesh,Theory,All,Classroom 207
+5,A,Wednesday,11:45,12:45,23CSE532,DVT,Vinutha K,Theory,All,Classroom 207
+5,A,Wednesday,13:30,14:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,A,Wednesday,14:30,15:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,A,Wednesday,15:30,16:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,A,Thursday,08:30,09:30,23CSL504,CN Lab,Dr. Prasad A Y,Lab,A1,"Bellmen Ford Lab - 3"
+5,A,Thursday,08:30,09:30,23CSAE52,CC Lab,Vijayalaxmi Joshi,Lab,A2,"Alan Turing Lab - 1 & 3"
+5,A,Thursday,08:30,09:30,23CSI502,SE&PM Lab,Jyothi P.K,Lab,A3,"Sutherland and Lee Lab - 01"
+5,A,Thursday,09:30,10:30,23CSL504,CN Lab,Dr. Prasad A Y,Lab,A1,"Bellmen Ford Lab - 3"
+5,A,Thursday,09:30,10:30,23CSAE52,CC Lab,Vijayalaxmi Joshi,Lab,A2,"Alan Turing Lab - 1 & 3"
+5,A,Thursday,09:30,10:30,23CSI502,SE&PM Lab,Jyothi P.K,Lab,A3,"Sutherland and Lee Lab - 01"
+5,A,Thursday,10:45,11:45,23CSI502,SE&PM,Shubha T V,Theory,All,Classroom 207
+5,A,Thursday,11:45,12:45,23CSE532,DVT,Vinutha K,Theory,All,Classroom 207
+5,A,Thursday,13:30,14:30,23CST501,CN,Dr. Prasad A Y,Theory,All,Classroom 207
+5,A,Thursday,14:30,15:30,23CSP512,A. JAVA,Rajani,Theory,All,Classroom 207
+5,A,Thursday,15:30,16:30,NA,Library,NA,Activity,All,NA
+5,A,Friday,08:30,09:30,23SFHH06,Bioscience,Paramesh,Theory,All,Classroom 207
+5,A,Friday,09:30,10:30,23CSI503,DBMS,Dr. Bindiya M K,Theory,All,Classroom 207
+5,A,Friday,10:45,11:45,23CSAE52,CC Lab,Vijayalaxmi Joshi,Lab,A1,"Charles Babbage Lab - 01"
+5,A,Friday,10:45,11:45,23CSI502,SE&PM Lab,Jyothi P.K,Lab,A2,"Alan Turing Lab - 3"
+5,A,Friday,10:45,11:45,23CSI503,DBMS Lab,Dr. Bindiya M K,Lab,A3,"Bellmen ford Lab - 01"
+5,A,Friday,11:45,12:45,23CSAE52,CC Lab,Vijayalaxmi Joshi,Lab,A1,"Charles Babbage Lab - 01"
+5,A,Friday,11:45,12:45,23CSI502,SE&PM Lab,Jyothi P.K,Lab,A2,"Alan Turing Lab - 3"
+5,A,Friday,11:45,12:45,23CSI503,DBMS Lab,Dr. Bindiya M K,Lab,A3,"Bellmen ford Lab - 01"
+5,A,Friday,13:30,14:30,NA,PBL/ABL,NA,Activity,All,NA
+5,A,Friday,14:30,15:30,NA,PBL/ABL,NA,Activity,All,NA
+5,A,Friday,15:30,16:30,NA,PBL/ABL,NA,Activity,All,NA
+5,A,Saturday,08:30,16:30,NA,PBL/ABL,NA,Activity,All,NA
+5,B,Monday,08:30,09:30,23CSI502,SE&PM Lab,Lochan Gowda M,Lab,B1,"Sutherland and Lee Lab - 2"
+5,B,Monday,08:30,09:30,23CSI503,DBMS Lab,Dr. Ajay BN,Lab,B2,"Bellmen ford Lab - 02"
+5,B,Monday,08:30,09:30,23CSL504,CN Lab,Vinutha K,Lab,B3,"Alan Turing Lab - 03"
+5,B,Monday,09:30,10:30,23CSI502,SE&PM Lab,Lochan Gowda M,Lab,B1,"Sutherland and Lee Lab - 2"
+5,B,Monday,09:30,10:30,23CSI503,DBMS Lab,Dr. Ajay BN,Lab,B2,"Bellmen ford Lab - 02"
+5,B,Monday,09:30,10:30,23CSL504,CN Lab,Vinutha K,Lab,B3,"Alan Turing Lab - 03"
+5,B,Monday,10:45,11:45,NA,HRD,NA,Activity,All,Classroom 301
+5,B,Monday,11:45,12:45,23CST501,CN,Vinutha K,Theory,All,Classroom 301
+5,B,Monday,13:30,14:30,23CST501,CN,Vinutha K,Theory,All,Classroom 301
+5,B,Monday,14:30,15:30,23CSI503,DBMS,Dr. Ajay B N,Theory,All,Classroom 301
+5,B,Monday,15:30,16:30,23CSE534,React JS,Kavya G,Theory,All,Classroom 301
+5,B,Tuesday,08:30,09:30,23SFHH06,Bioscience,Dr. Banu Prakash,Theory,All,Classroom 301
+5,B,Tuesday,09:30,10:30,23CSP512,A. JAVA,Dhananjaya M,Theory,All,Classroom 301
+5,B,Tuesday,10:45,11:45,23CSI503,DBMS Lab,Dr. Ajay BN,Lab,B1,"Bellmen ford Lab - 02"
+5,B,Tuesday,10:45,11:45,23CSL504,CN Lab,Vinutha K,Lab,B2,"Alan Turing Lab - 03"
+5,B,Tuesday,10:45,11:45,23CSAE52,CC Lab,Srinidhi K S,Lab,B3,"Alan Turing Lab - 2"
+5,B,Tuesday,11:45,12:45,23CSI503,DBMS Lab,Dr. Ajay BN,Lab,B1,"Bellmen ford Lab - 02"
+5,B,Tuesday,11:45,12:45,23CSL504,CN Lab,Vinutha K,Lab,B2,"Alan Turing Lab - 03"
+5,B,Tuesday,11:45,12:45,23CSAE52,CC Lab,Srinidhi K S,Lab,B3,"Alan Turing Lab - 2"
+5,B,Tuesday,13:30,14:30,23CST501,CN,Vinutha K,Theory,All,Classroom 301
+5,B,Tuesday,14:30,15:30,23CSI502,SE&PM,Dr. Shantha Kumar H C,Theory,All,Classroom 301
+5,B,Tuesday,15:30,16:30,NA,Library,NA,Activity,All,NA
+5,B,Wednesday,08:30,09:30,23CST501,CN,Vinutha K,Theory,All,Classroom 301
+5,B,Wednesday,09:30,10:30,23CSP512,A. JAVA,Dhananjaya M,Theory,All,Classroom 301
+5,B,Wednesday,10:45,11:45,23CSI503,DBMS,Dr. Ajay B N,Theory,All,Classroom 301
+5,B,Wednesday,11:45,12:45,23CSE534,React JS,Kavya G,Theory,All,Classroom 301
+5,B,Wednesday,13:30,14:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,B,Wednesday,14:30,15:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,B,Wednesday,15:30,16:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,B,Thursday,08:30,09:30,23CSI503,DBMS,Dr. Ajay B N,Theory,All,Classroom 301
+5,B,Thursday,09:30,10:30,23CSI502,SE&PM,Dr. Shantha Kumar H C,Theory,All,Classroom 301
+5,B,Thursday,10:45,11:45,23CSP512,A. JAVA,Dhananjaya M,Theory,All,Classroom 301
+5,B,Thursday,11:45,12:45,23CSE534,React JS,Kavya G,Theory,All,Classroom 301
+5,B,Thursday,13:30,14:30,NA,PBL/ABL,NA,Activity,All,NA
+5,B,Thursday,14:30,15:30,NA,PBL/ABL,NA,Activity,All,NA
+5,B,Thursday,15:30,16:30,NA,PBL/ABL,NA,Activity,All,NA
+5,B,Friday,08:30,09:30,23SFHH06,Bioscience,Dr. Banu Prakash,Theory,All,Classroom 301
+5,B,Friday,09:30,10:30,23CSI502,SE&PM,Dr. Shantha Kumar H C,Theory,All,Classroom 301
+5,B,Friday,10:45,11:45,23CSAE52,CC Lab,Srinidhi K S,Lab,B1,"Charles Babbage Lab - 02"
+5,B,Friday,10:45,11:45,23CSI502,SE&PM Lab,Lochan Gowda M,Lab,B2,"Sutherland and Lee Lab - 2"
+5,B,Friday,10:45,11:45,23CSI503,DBMS Lab,Dr. Ajay BN,Lab,B3,"Bellmen ford Lab - 02"
+5,B,Friday,11:45,12:45,23CSAE52,CC Lab,Srinidhi K S,Lab,B1,"Charles Babbage Lab - 02"
+5,B,Friday,11:45,12:45,23CSI502,SE&PM Lab,Lochan Gowda M,Lab,B2,"Sutherland and Lee Lab - 2"
+5,B,Friday,11:45,12:45,23CSI503,DBMS Lab,Dr. Ajay BN,Lab,B3,"Bellmen ford Lab - 02"
+5,B,Friday,13:30,14:30,23CSL504,CN Lab,Vinutha K,Lab,B1,"Alan Turing Lab - 03"
+5,B,Friday,13:30,14:30,23CSAE52,CC Lab,Srinidhi K S,Lab,B2,"Charles Babbage Lab - 02"
+5,B,Friday,13:30,14:30,23CSI502,SE&PM Lab,Lochan Gowda M,Lab,B3,"Sutherland and Lee Lab - 2"
+5,B,Friday,14:30,15:30,23CSL504,CN Lab,Vinutha K,Lab,B1,"Alan Turing Lab - 03"
+5,B,Friday,14:30,15:30,23CSAE52,CC Lab,Srinidhi K S,Lab,B2,"Charles Babbage Lab - 02"
+5,B,Friday,14:30,15:30,23CSI502,SE&PM Lab,Lochan Gowda M,Lab,B3,"Sutherland and Lee Lab - 2"
+5,B,Friday,15:30,16:30,NA,Library,NA,Activity,All,NA
+5,B,Saturday,08:30,16:30,NA,PBL/ABL,NA,Activity,All,NA
+5,C,Monday,08:30,09:30,23CSI503,DBMS,Jyothi P.K,Theory,All,Classroom 302
+5,C,Monday,09:30,10:30,23CSI502,SE&PM,Dr. Shantha Kumar H C,Theory,All,Classroom 302
+5,C,Monday,10:45,11:45,23CSI502,SE&PM Lab,Dr. Shaethakumar H C,Lab,C1,"Sutherland and Lee Lab - 01"
+5,C,Monday,10:45,11:45,23CSI503,DBMS Lab,Jyothi P.K,Lab,C2,"Bellmen ford Lab - 01"
+5,C,Monday,10:45,11:45,23CSL504,CN Lab,Lochan Gowda M,Lab,C3,"Alan Turing Lab - 03"
+5,C,Monday,11:45,12:45,23CSI502,SE&PM Lab,Dr. Shaethakumar H C,Lab,C1,"Sutherland and Lee Lab - 01"
+5,C,Monday,11:45,12:45,23CSI503,DBMS Lab,Jyothi P.K,Lab,C2,"Bellmen ford Lab - 01"
+5,C,Monday,11:45,12:45,23CSL504,CN Lab,Lochan Gowda M,Lab,C3,"Alan Turing Lab - 03"
+5,C,Monday,13:30,14:30,23CSP512,A. JAVA,Dr. Arun kumar D R,Theory,All,Classroom 302
+5,C,Monday,14:30,15:30,23CSI502,SE&PM,Dr. Shantha Kumar H C,Theory,All,Classroom 302
+5,C,Monday,15:30,16:30,23CSE532,DVT,Dr. Prakruthi M K,Theory,All,Classroom 302
+5,C,Tuesday,08:30,09:30,23CSI503,DBMS Lab,Jyothi P.K,Lab,C1,"Bellmen ford Lab - 01"
+5,C,Tuesday,08:30,09:30,23CSL504,CN Lab,Lochan Gowda M,Lab,C2,"Bellmen Ford Lab - 3"
+5,C,Tuesday,08:30,09:30,23CSAE52,CC Lab,Dr. Ajay B N,Lab,C3,"Charles Babbage Lab - 02"
+5,C,Tuesday,09:30,10:30,23CSI503,DBMS Lab,Jyothi P.K,Lab,C1,"Bellmen ford Lab - 01"
+5,C,Tuesday,09:30,10:30,23CSL504,CN Lab,Lochan Gowda M,Lab,C2,"Bellmen Ford Lab - 3"
+5,C,Tuesday,09:30,10:30,23CSAE52,CC Lab,Dr. Ajay B N,Lab,C3,"Charles Babbage Lab - 02"
+5,C,Tuesday,10:45,11:45,23SFHH06,Bioscience,Dr. Savitha,Theory,All,Classroom 302
+5,C,Tuesday,11:45,12:45,23CST501,CN,Lochan Gowda M,Theory,All,Classroom 302
+5,C,Tuesday,13:30,14:30,NA,HRD,NA,Activity,All,Classroom 302
+5,C,Tuesday,14:30,15:30,NA,Library,NA,Activity,All,NA
+5,C,Wednesday,08:30,09:30,23CSL504,CN Lab,Lochan Gowda M,Lab,C1,"Bellmen Ford Lab - 3"
+5,C,Wednesday,08:30,09:30,23CSAE52,CC Lab,Dr. Ajay B N,Lab,C2,"Charles Babbage Lab - 01"
+5,C,Wednesday,08:30,09:30,23CSI502,SE&PM Lab,Dr. Shaethakumar H C,Lab,C3,"Sutherland and Lee Lab - 02"
+5,C,Wednesday,09:30,10:30,23CSL504,CN Lab,Lochan Gowda M,Lab,C1,"Bellmen Ford Lab - 3"
+5,C,Wednesday,09:30,10:30,23CSAE52,CC Lab,Dr. Ajay B N,Lab,C2,"Charles Babbage Lab - 01"
+5,C,Wednesday,09:30,10:30,23CSI502,SE&PM Lab,Dr. Shaethakumar H C,Lab,C3,"Sutherland and Lee Lab - 02"
+5,C,Wednesday,10:45,11:45,23CST501,CN,Lochan Gowda M,Theory,All,Classroom 302
+5,C,Wednesday,11:45,12:45,23CSE532,DVT,Dr. Prakruthi M K,Theory,All,Classroom 302
+5,C,Wednesday,13:30,14:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,C,Wednesday,14:30,15:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,C,Wednesday,15:30,16:30,NA,Sports/Cultural/Technical Activities,NA,Activity,All,NA
+5,C,Thursday,08:30,09:30,23CSP512,A. JAVA,Dr. Arun kumar D R,Theory,All,Classroom 302
+5,C,Thursday,09:30,10:30,23CST501,CN,Lochan Gowda M,Theory,All,Classroom 302
+5,C,Thursday,10:45,11:45,23CSI503,DBMS,Jyothi P.K,Theory,All,Classroom 302
+5,C,Thursday,11:45,12:45,23CSE532,DVT,Dr. Prakruthi M K,Theory,All,Classroom 302
+5,C,Thursday,13:30,14:30,23CSAE52,CC Lab,Dr. Ajay B N,Lab,C1,"Charles Babbage Lab - 01"
+5,C,Thursday,13:30,14:30,23CSI502,SE&PM Lab,Dr. Shaethakumar H C,Lab,C2,"Sutherland and Lee Lab - 01"
+5,C,Thursday,13:30,14:30,23CSI503,DBMS Lab,Jyothi P.K,Lab,C3,"Bellmen ford Lab - 02"
+5,C,Thursday,14:30,15:30,23CSAE52,CC Lab,Dr. Ajay B N,Lab,C1,"Charles Babbage Lab - 01"
+5,C,Thursday,14:30,15:30,23CSI502,SE&PM Lab,Dr. Shaethakumar H C,Lab,C2,"Sutherland and Lee Lab - 01"
+5,C,Thursday,14:30,15:30,23CSI503,DBMS Lab,Jyothi P.K,Lab,C3,"Bellmen ford Lab - 02"
+5,C,Thursday,15:30,16:30,NA,Library,NA,Activity,All,NA
+5,C,Friday,08:30,09:30,23SFHH06,Bioscience,Dr. Savitha,Theory,All,Classroom 302
+5,C,Friday,09:30,10:30,23CSP512,A. JAVA,Dr. Arun kumar D R,Theory,All,Classroom 302
+5,C,Friday,10:45,11:45,23CSI502,SE&PM,Dr. Shantha Kumar H C,Theory,All,Classroom 302
+5,C,Friday,11:45,12:45,23CSI503,DBMS,Jyothi P.K,Theory,All,Classroom 302
+5,C,Friday,13:30,14:30,NA,PBL/ABL,NA,Activity,All,NA
+5,C,Friday,14:30,15:30,NA,PBL/ABL,NA,Activity,All,NA
+5,C,Friday,15:30,16:30,NA,PBL/ABL,NA,Activity,All,NA
+5,C,Saturday,08:30,16:30,NA,PBL/ABL,NA,Activity,All,NA
