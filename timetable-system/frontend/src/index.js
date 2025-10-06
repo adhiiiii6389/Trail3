@@ -2,6 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
+import { AuthProvider } from './context/AuthContext'
 import reportWebVitals from './reportWebVitals';
 
 // Get the root element from the DOM
@@ -10,7 +11,9 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 // Render the App component using React 18's createRoot API
 root.render(
   <React.StrictMode>
-    <App />
+    <AuthProvider>
+      <App />
+    </AuthProvider>
   </React.StrictMode>
 );
 

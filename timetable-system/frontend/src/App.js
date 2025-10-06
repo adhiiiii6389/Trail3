@@ -1,7 +1,12 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom';
 import './App.css';
-
+import Login from './components/auth/Login';
+import Signup from './components/auth/Signup';
+import ForgotPassword from './components/auth/ForgotPassword';
+import ProtectedRoute from './components/common/ProtectedRoute';
+import AdminDashboard from './components/admin/AdminDashboard';
+import { useAuth } from './context/AuthContext';
 // Import components (will be created next)
 // Placeholder components for now - will be replaced with actual implementations
 const StudentTimetable = React.lazy(() => import('./components/student/StudentTimetable').catch(() => ({
@@ -47,6 +52,16 @@ const PlaceholderComponent = ({ title, description }) => (
 
 const NavigationBar = () => {
   const location = useLocation();
+  const { currentUser, userRole, logout } = useAuth();
+
+  const handleLogout = async () => {
+    try {
+      await logout();
+      window.location.href = '/login';
+    } catch (error) {
+      console.error('Logout failed:', error);
+    }
+  };
 
   const navLinks = [
     { to: '/', label: 'Home', icon: '🏠' },
@@ -93,7 +108,8 @@ const NavigationBar = () => {
         <div style={{
           display: 'flex',
           gap: '5px',
-          flexWrap: 'wrap'
+          flexWrap: 'wrap',
+          alignItems: 'center'
         }}>
           {navLinks.map((link) => (
             <Link
@@ -128,6 +144,56 @@ const NavigationBar = () => {
               <span>{link.label}</span>
             </Link>
           ))}
+          
+          {/* User Profile & Logout (only show if authenticated) */}
+          {currentUser && (
+            <>
+              <div style={{
+                color: 'white',
+                padding: '15px 20px',
+                fontSize: '0.85rem',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                borderLeft: '1px solid rgba(255,255,255,0.3)',
+                marginLeft: '10px'
+              }}>
+                <span>👤</span>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                  <span style={{ fontWeight: '600' }}>{currentUser.email}</span>
+                  <span style={{ fontSize: '0.75rem', opacity: 0.8, textTransform: 'uppercase' }}>
+                    {userRole || 'User'}
+                  </span>
+                </div>
+              </div>
+              <button
+                onClick={handleLogout}
+                style={{
+                  color: 'white',
+                  backgroundColor: 'rgba(255,255,255,0.1)',
+                  border: '1px solid rgba(255,255,255,0.3)',
+                  padding: '10px 20px',
+                  borderRadius: '4px',
+                  fontSize: '0.9rem',
+                  fontWeight: '500',
+                  cursor: 'pointer',
+                  transition: 'all 0.3s ease',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px'
+                }}
+                onMouseEnter={(e) => {
+                  e.target.style.backgroundColor = 'rgba(255,255,255,0.2)';
+                }}
+                onMouseLeave={(e) => {
+                  e.target.style.backgroundColor = 'rgba(255,255,255,0.1)';
+                }}
+              >
+                <span>🚪</span>
+                <span>Logout</span>
+              </button>
+            </>
+          )}
         </div>
       </div>
     </nav>
@@ -362,40 +428,6 @@ const StatusItem = ({ label, status, success }) => {
 };
 
 // ============================================================================
-// ADMIN PLACEHOLDER PAGE
-// ============================================================================
-
-const AdminPlaceholder = () => {
-  return (
-    <div style={{
-      maxWidth: '800px',
-      margin: '50px auto',
-      padding: '40px',
-      backgroundColor: 'white',
-      borderRadius: '12px',
-      boxShadow: '0 4px 6px rgba(0,0,0,0.1)',
-      textAlign: 'center'
-    }}>
-      <div style={{ fontSize: '4rem', marginBottom: '20px' }}>⚙️</div>
-      <h2 style={{ color: '#1976D2', marginBottom: '20px' }}>Admin Dashboard</h2>
-      <p style={{ color: '#666', fontSize: '1.1rem', marginBottom: '30px' }}>
-        Advanced management and analytics tools coming soon
-      </p>
-      <div style={{
-        padding: '20px',
-        backgroundColor: '#FFF3E0',
-        borderRadius: '8px',
-        border: '1px solid #FF9800'
-      }}>
-        <p style={{ color: '#F57C00', margin: 0 }}>
-          🚧 Under Development - Check back later!
-        </p>
-      </div>
-    </div>
-  );
-};
-
-// ============================================================================
 // 404 NOT FOUND PAGE
 // ============================================================================
 
@@ -470,17 +502,39 @@ function App() {
         <main style={{ minHeight: 'calc(100vh - 200px)' }}>
           <React.Suspense fallback={<LoadingSpinner />}>
             <Routes>
-              {/* Home Page */}
-              <Route path="/" element={<HomePage />} />
+              {/* Authentication Routes - Public */}
+              <Route path="/login" element={<Login />} />
+              <Route path="/signup" element={<Signup />} />
+              <Route path="/forgot-password" element={<ForgotPassword />} />
               
-              {/* Student Timetable Page */}
-              <Route path="/student" element={<StudentTimetable />} />
+              {/* Home Page - Protected (any authenticated user) */}
+              <Route path="/" element={
+                <ProtectedRoute>
+                  <HomePage />
+                </ProtectedRoute>
+              } />
               
-              {/* Teacher Timetable Page */}
-              <Route path="/teacher" element={<TeacherTimetable />} />
+              {/* Student Timetable Page - Protected (student role only) */}
+              <Route path="/student" element={
+                <ProtectedRoute allowedRoles={['student']}>
+                  {/* Access DENIED (admins shouldn't access student view) */}
+                  <StudentTimetable />
+                </ProtectedRoute>
+              } />
               
-              {/* Admin Dashboard (Placeholder) */}
-              <Route path="/admin" element={<AdminPlaceholder />} />
+              {/* Teacher Timetable Page - Protected (teacher role only) */}
+              <Route path="/teacher" element={
+                <ProtectedRoute allowedRoles={['teacher', 'admin']}>
+                  <TeacherTimetable />
+                </ProtectedRoute>
+              } />
+              
+              {/* Admin Dashboard - Protected (admin role only) */}
+              <Route path="/admin/*" element={
+                <ProtectedRoute allowedRoles={['admin']}>
+                  <AdminDashboard />
+                </ProtectedRoute>
+              } />
               
               {/* 404 Not Found (Catch-all route) */}
               <Route path="*" element={<NotFoundPage />} />

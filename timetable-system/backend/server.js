@@ -12,6 +12,11 @@ dotenv.config();
 
 // Import routes
 const timetableRoutes = require('./routes/timetable.routes');
+const coursesRoutes = require('./routes/courses.routes');
+const teacherRoutes = require('./routes/teachers.routes');
+const roomsRoutes = require('./routes/rooms.routes');
+const studentsRoutes = require('./routes/students.routes');
+
 
 // ============================================================================
 // APP INITIALIZATION
@@ -74,6 +79,10 @@ app.get('/', (req, res) => {
     endpoints: {
       health: '/api/health',
       timetable: '/api/timetable',
+      courses: '/api/courses',
+      teachers: '/api/teachers',
+      rooms: '/api/rooms',
+      students: '/api/students',
       docs: 'https://github.com/adhiiiii6389/Trail3'
     }
   });
@@ -100,6 +109,29 @@ app.get('/api/health', (req, res) => {
  */
 app.use('/api/timetable', timetableRoutes);
 
+/**
+ * Courses API Routes
+ * All routes starting with /api/courses
+ */
+app.use('/api/courses', coursesRoutes);
+
+/**
+ * Teachers API Routes
+ * All routes starting with /api/teachers
+ */
+app.use('/api/teachers', teacherRoutes);
+
+/**
+ * Rooms API Routes
+ * All routes starting with /api/rooms
+ */
+app.use('/api/rooms', roomsRoutes);
+
+/**
+ * Students API Routes
+ * All routes starting with /api/students
+ */
+app.use('/api/students', studentsRoutes);
 // ============================================================================
 // ERROR HANDLING MIDDLEWARE
 // ============================================================================
@@ -117,7 +149,11 @@ app.use((req, res, next) => {
     availableEndpoints: {
       root: '/',
       health: '/api/health',
-      timetable: '/api/timetable/*'
+      timetable: '/api/timetable/*',
+      courses: '/api/courses/*',
+      teachers: '/api/teachers/*',
+      rooms: '/api/rooms/*',
+      students: '/api/students/*'
     }
   });
 });
